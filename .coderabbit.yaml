@@ -1,0 +1,26 @@
+language: en-US
+reviews:
+  profile: assertive
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_filters:
+    - "!pnpm-lock.yaml"
+    - "!src/assets/animations/**"
+  path_instructions:
+    - path: "**/*.{ts,tsx}"
+      instructions: |
+        Enforce clean architecture and code style:
+        - Avoid unnecessary verbose comments in implementation code.
+        - Keep components modular and single-responsibility.
+        - Ensure strict TypeScript typing (avoid 'any').
+        - Conditional class names go through cn(). Use semantic theme tokens instead of raw hex values.
+        - Feature-Sliced Design: imports point down (app -> widgets -> features -> entities -> shared).
+    - path: "src/languages/locales/*.json"
+      instructions: |
+        Check that every key exists in en.json and placeholders match the English source strings.
+chat:
+  auto_reply: true
