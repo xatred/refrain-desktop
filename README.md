@@ -1,6 +1,6 @@
 # refrain
 
-A lightweight, modern, ad-free desktop music streaming player with syllable-synchronized lyrics, built-in equalizer, floating miniplayer overlay, and personal GitHub Gist sync.
+A lightweight, modern, ad-free desktop music streaming player with syllable-synchronized lyrics, built-in equalizer, and personal GitHub Gist sync.
 
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg?style=flat-square)](./LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Linux%20%7C%20macOS-2ec4b6?style=flat-square)](#installation)
@@ -33,7 +33,7 @@ A lightweight, modern, ad-free desktop music streaming player with syllable-sync
 
 ![refrain preview](./.github/assets/preview.jpg)
 
-refrain is an open-source desktop music player built for fast, distraction-free listening with complete respect for user privacy. It offers ad-free online music streaming, synchronized karaoke lyrics, local audio file playback, a 10-band equalizer with pitch/tempo controls, customizable global shortcuts, and a floating miniplayer overlay wrapped in an uncluttered desktop interface (with English and Russian localization).
+refrain is an open-source desktop music player built for fast, distraction-free listening with complete respect for user privacy. It offers ad-free online music streaming, synchronized karaoke lyrics, local audio file playback, a 10-band equalizer with pitch/tempo controls, and customizable global shortcuts wrapped in an uncluttered desktop interface (with English and Russian localization).
 
 The application follows a local-first design: no proprietary refrain accounts are required, no usage telemetry is collected, and your library remains on your machine unless you choose to sync it to your own secret GitHub Gist.
 
@@ -45,7 +45,7 @@ The application follows a local-first design: no proprietary refrain accounts ar
 - **Synchronized Lyrics**: Real-time syllable-by-syllable and line-by-line synchronized lyrics powered by [LRCLIB](https://lrclib.net/) and additional fallback lyric sources, plus embedded ID3/local lyrics support and per-track timing offset adjustment.
 - **Audio Controls & Equalizer**: 10-band graphic equalizer (`32 Hz – 16 kHz`) with built-in and custom presets, independent pitch shifting, and tempo scaling.
 - **Local Audio Support**: Import and play local audio files (`.mp3`, `.flac`, `.m4a`, `.aac`, `.ogg`, `.opus`, `.wav`, `.webm`) with automatic caching for offline playback.
-- **Floating Miniplayer & Shortcuts**: Compact always-on-top miniplayer overlay (including native Windows 11 snap-to-top preview) and customizable global/in-app keyboard shortcuts.
+- **Keyboard Shortcuts**: Customizable global and in-app keyboard shortcuts for playback, seeking, queue navigation, and quick likes.
 - **Personal Cloud Sync & JSON Backup**: Back up and restore your liked tracks, playlists, albums, artists, and equalizer presets via a secret GitHub Gist (`Merge` / `Replace` restore modes and auto-sync) or offline JSON export/import.
 - **Discord Rich Presence**: Live activity status showing the current track, artist, artwork, and playback progress (including Linux `arRPC` support).
 - **Privacy by Default**: No telemetry collectors, no crash-report uploads, and OS-encrypted local token storage via Electron `safeStorage`.
@@ -88,6 +88,8 @@ Choose either the portable AppImage or the `.deb` package:
 3. Launch `refrain` from your application menu or run `refrain` in a terminal.
 
 ### macOS
+
+> Requires **macOS 13 (Ventura)** or later (Apple Silicon or Intel).
 
 1. Download `refrain-<version>-arm64.dmg` (Apple Silicon) or `refrain-<version>-x64.dmg` (Intel) — or the corresponding `.zip` archive — from [Releases](https://github.com/xatred/refrain-desktop/releases/latest).
 2. Open the `.dmg` and drag **refrain** into your **Applications** folder.
